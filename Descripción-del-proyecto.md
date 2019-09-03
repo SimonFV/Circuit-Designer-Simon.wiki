@@ -1,0 +1,3 @@
+Descripción del proyecto
+
+El proyecto consiste en el desarrollo de un programa de software para la creación de diagramas lógicos a partir de compuertas lógicas. El mismo debe mostrar una serie de compuertas lógicas básicas para la creación de los primeros diagramas. También debe incluir la opción de guardar los diagramas creados en una nuevo objeto compuesto que funcionara como otra compuerta lógica nueva. Al terminar de armar el diagrama el programa debe ofrecer una opción de mostrar los resultados de las salidas en formato de ceros y unos para las diferentes entradas ingresadas por el usuario.
