@@ -8,7 +8,7 @@ Como usuario, quiero una función que me permita arrastrar las compuertas desde 
 * Frecuencia: Alta
 * Valor: Alto
 
-Como usuario, quiero poder conectar dos compuertas mediante una línea al hacer click en los puntos de entrada y salida de estas, respectivamente.
+Como usuario, quiero poder conectar dos compuertas mediante una línea con color aleatorio al hacer click en los puntos de entrada y salida de estas, respectivamente; para distinguir mejor las conexiones.
 * Frecuencia: Alta
 * Valor: Alto
 
