@@ -21,11 +21,11 @@ Como usuario, quiero poder ver  y modificar los valores de las entradas y salida
 * Valor: Bajo
 
 Como usuario, quiero que al presionar un botón se me presente una tabla con todas las entradas y salidas del diagrama y los resultados de todas las posibles opciones.
-* Frecuencia: Alta
+* Frecuencia: Baja
 * Valor: Alto
 
 Como usuario, quiero que el panel de ensamblado se pueda agrandar al arrastrar una compuerta su límite, para así poder crear diagramas de cualquier tamaño.
-* Frecuencia: Alta
+* Frecuencia: Media
 * Valor: Bajo
 
 Como usuario, quiero que al hacer click sobre una compuerta esta se muestre de forma seleccionada, y poder eliminarla al presionar la tecla "Suprimir".
