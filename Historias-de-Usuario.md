@@ -1,4 +1,4 @@
-Historias de Usuario
+**Historias de Usuario**
 
 Como usuario, quiero el menú de las compuertas en un panel vertical al lado izquierdo de la interfaz para tener un mejor acceso a estas mientras armo el diagrama.
 * Frecuencia: Alta
@@ -32,6 +32,8 @@ Como usuario, quiero que al hacer click sobre una compuerta esta se muestre de f
 * Frecuencia: Alta
 * Valor: Medio
 
-Historias de usuario ordenadas por criticalidad
 
-![](https://drive.google.com/open?id=1jZXJtjjmuOfvxJcbSBHS5dv4HEHNptJZ)
+**Historias de usuario ordenadas por criticalidad**
+
+
+![Historias de usuario por criticalidad](https://user-images.githubusercontent.com/47420204/65289128-bab19e00-db06-11e9-822f-659b4aabc292.png)
