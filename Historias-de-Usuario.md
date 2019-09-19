@@ -34,4 +34,4 @@ Como usuario, quiero que al hacer click sobre una compuerta esta se muestre de f
 
 Historias de usuario ordenadas por criticalidad
 
-
+![](https://drive.google.com/open?id=1jZXJtjjmuOfvxJcbSBHS5dv4HEHNptJZ)
