@@ -1,8 +1,8 @@
-**Descripción del proyecto**
+**Descripción del Proyecto**
 
 El proyecto consiste en el desarrollo de un programa de software para la creación de diagramas lógicos a partir de compuertas lógicas. En este se muestran una serie de compuertas lógicas básicas para la creación de los primeros diagramas. También incluye la opción de guardar los diagramas creados en un nuevo objeto que funcionará como otra compuerta lógica nueva. Al terminar de armar el diagrama el programa ofrece una opción de mostrar los resultados de las salidas en formato de ceros y unos para las diferentes entradas ingresadas por el usuario.
 
-**Lista de características**
+**Lista de Características**
 
 La interfaz del programa deberá contener las siguientes características mínimas:
 1. Un menú donde se dispongan las compuertas lógicas básicas: AND, OR, NOT, NAND, NOR, XOR y XNOR.
