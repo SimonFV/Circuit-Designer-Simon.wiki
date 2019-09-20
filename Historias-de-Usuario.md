@@ -33,7 +33,7 @@ Como usuario, quiero que al hacer click sobre una compuerta esta se muestre de f
 * Valor: Medio
 
 
-**Historias de usuario ordenadas por criticalidad**
+**Historias de usuario ordenadas por Criticalidad**
 
 
 ![Historias de usuario por criticalidad](https://user-images.githubusercontent.com/47420204/65289128-bab19e00-db06-11e9-822f-659b4aabc292.png)
